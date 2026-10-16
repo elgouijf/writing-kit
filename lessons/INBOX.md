@@ -57,3 +57,7 @@ A course book replaces the slides: present every example in full, never refer th
 ## 2026-10-14 · course book · promoted → E14
 Push-down was defined by its purpose ("move selections close to the table"); the reader could not apply it and did not see how an operator tree computes.
 Define a transformation by its equivalence and condition, give numbered steps, and run them on a toy instance showing each intermediate result.
+
+## 2026-10-17 · course book · covered by E16
+A new chapter ran at 0.83 of its source because the book's older chapters (1.1 to 1.4) were taken as the norm.
+Size a chapter with `check_length.py` against E16 before the first build, never against neighbouring chapters.
