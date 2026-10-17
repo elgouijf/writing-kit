@@ -61,3 +61,7 @@ Define a transformation by its equivalence and condition, give numbered steps, a
 ## 2026-10-17 · course book · covered by E16
 A new chapter ran at 0.83 of its source because the book's older chapters (1.1 to 1.4) were taken as the norm.
 Size a chapter with `check_length.py` against E16 before the first build, never against neighbouring chapters.
+
+## 2026-10-17 · explaining / course book · new
+A prediction formula was written with a bare $\sum_v$; the reader could not tell which users were summed and asked why one user (a negative-similarity one) was left out.
+Write the index set under every sum ($\sum_{v\in N_i(u)}$), as the source does, and say in one line who is excluded and why.
