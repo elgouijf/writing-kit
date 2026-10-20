@@ -1,12 +1,14 @@
 """Check that each course-book chapter is shorter than its source by a set factor (rule E16).
 
 usage:
-  python3 check_length.py [--max R] CHAPTER:SOURCE[:R] [CHAPTER:SOURCE[:R] ...]
+  python3 check_length.py [--max R] CHAPTER:SOURCE[+SOURCE...][:R] [...]
 
 Length is counted in words, never pages: margin definitions, boxes and figures change the page
 count without changing the content. A chapter's .tex excludes the margin glossary, which lives in
-glossary.tex. R is the largest allowed chapter/source ratio (default 0.5); give a lower R to a less
-important source. Exits 1 when a chapter, or the whole book, is over its limit.
+glossary.tex, TikZ code (coordinates and styles are not prose) and anything between the lines
+`% check_length: off` and `% check_length: on` (or the end of file), such as assignment solutions. Sources are .pdf, .docx or
+text; join several with '+'. R is the largest allowed chapter/source ratio (default 0.5); give a
+lower R to a less important source. Exits 1 when a chapter, or the whole book, is over its limit.
 """
 import re
 import subprocess
@@ -19,13 +21,20 @@ def text_of(path):
     if p.suffix == '.pdf':
         return subprocess.run(['pdftotext', str(p), '-'],
                               capture_output=True, text=True, check=True).stdout
+    if p.suffix == '.docx':
+        return subprocess.run(['pandoc', str(p), '-t', 'plain'],
+                              capture_output=True, text=True, check=True).stdout
     return p.read_text(encoding='utf-8', errors='replace')
 
 
 def words(path):
+    if '+' in path:
+        return sum(words(p) for p in path.split('+'))
     text = text_of(path)
     if Path(path).suffix == '.tex':
+        text = re.sub(r'^% check_length: off$.*?(^% check_length: on$|\Z)', ' ', text, flags=re.S | re.M)
         text = re.sub(r'(?<!\\)%.*', '', text)
+        text = re.sub(r'\\begin\{tikzpicture\}.*?\\end\{tikzpicture\}', ' ', text, flags=re.S)
         text = re.sub(r'\\(begin|end)\{[^}]*\}(\[[^\]]*\])?', ' ', text)
         text = re.sub(r'\\[A-Za-z]+\*?(\[[^\]]*\])?', ' ', text)
     return len(re.findall(r"[A-Za-z][A-Za-z'-]*|\d+(?:[.,]\d+)?", text))

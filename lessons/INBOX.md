@@ -14,6 +14,14 @@ Scope tags: `all`, `reports`, `coursework`, `academic-english`, `explaining`, `l
 
 ---
 
+## 2026-10-20 · course book · promoted → E16
+A new chapter was sized against the older chapters again (week 3 at 2.4× its slides while E16 allows 0.5×); bringing every chapter under the limit then showed that TikZ code alone exceeded it and that quiz solutions were counted as content. The user: "remove the quiz answers from the calculation… only the actual course content is concerned."
+Count only course content: exclude assignment solutions and figure code from the chapter, and assignment files from the sources; run check_length.py before the first build.
+
+## 2026-10-20 · explaining · open
+Quiz answers were written from the slides' extracted text only; the user objected that the answers must be given "in the context of the slides". Looking at the rendered slides changed the framing (the slides' lattice names, column order of the viewed table, row order of the result tables).
+Before answering from a deck, look at the rendered pages, and phrase answers in the deck's own notation, labels and conventions.
+
 ## 2026-10-16 · course book · promoted → E16
 The user asked for a general check that a course book is shorter than its sources and each chapter shorter than its source by a factor depending on its importance, measured in a unit other than pages (the margin column and boxes inflate pages).
 Cap each chapter's word share of its source (default 50 %, lower for less important sources); check with tools/check_length.py.
