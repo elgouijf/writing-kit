@@ -14,6 +14,10 @@ Scope tags: `all`, `reports`, `coursework`, `academic-english`, `explaining`, `l
 
 ---
 
+## 2026-10-25 · academic-english · open
+Asked to "correct and complete" the author's own handwritten draft; the first pass rewrote it into polished prose. Reply: "keep my style".
+When correcting the author's own draft, keep their wording and sentence shapes; fix only grammar, the genre's rules and facts, list each fix, and write additions in their voice.
+
 ## 2026-10-20 · course book · promoted → E16
 A new chapter was sized against the older chapters again (week 3 at 2.4× its slides while E16 allows 0.5×); bringing every chapter under the limit then showed that TikZ code alone exceeded it and that quiz solutions were counted as content. The user: "remove the quiz answers from the calculation… only the actual course content is concerned."
 Count only course content: exclude assignment solutions and figure code from the chapter, and assignment files from the sources; run check_length.py before the first build.
