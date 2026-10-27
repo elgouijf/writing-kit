@@ -14,6 +14,10 @@ Scope tags: `all`, `reports`, `coursework`, `academic-english`, `explaining`, `l
 
 ---
 
+## 2026-10-27 · explaining · open
+Follow-up answers in a chat explanation grew into tables, recaps and side notes; reply: "too much blah blah. Try to be concise, try to be direct."
+In follow-up questions during an explanation, answer the exact question in a few lines, with one small example at most; no restating, no extra tables.
+
 ## 2026-10-25 · academic-english · open
 Asked to "correct and complete" the author's own handwritten draft; the first pass rewrote it into polished prose. Reply: "keep my style".
 When correcting the author's own draft, keep their wording and sentence shapes; fix only grammar, the genre's rules and facts, list each fix, and write additions in their voice.
