@@ -85,3 +85,7 @@ Size a chapter with `check_length.py` against E16 before the first build, never 
 ## 2026-10-17 · explaining / course book · promoted → E17
 A prediction formula was written with a bare $\sum_v$; the reader could not tell which users were summed and asked why one user (a negative-similarity one) was left out.
 Write the index set under every sum ($\sum_{v\in N_i(u)}$), as the source does, and say in one line who is excluded and why.
+
+## 2026-11-06 · explaining / course book · promoted → E18
+A step figure of a gated unit drew the value as flowing through the gate box and left out the old state; the reader could not follow it. Side-by-side figures of the plain and the gated unit, one shared layout, the extra memory path highlighted, made it click, with an analogy carried through the text.
+Wire a figure exactly like its formula (each term an arrow into the operator that uses it, control signals from the side, carried state as its own line), and draw variants of one mechanism side by side in one layout with the differing element highlighted.
