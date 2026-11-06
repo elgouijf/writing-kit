@@ -16,9 +16,9 @@ Everything this skill needs sits under `kit/` (the kit root). Load only what the
 
 ## 2. Which rules to read
 
-Open `kit/rules/INDEX.md` (one line per rule), then the modules the profile lists. Typical loads:
+Read `kit/rules/INDEX.md` before writing and keep it in mind: one line per rule, each with its `file:line`. While writing, whenever a passage falls under a rule (a heading, a number, a hedge, a list…), open that rule at its line for the fix and the detail, then write. Grep the ID (`| B1 |`, `**B1.`) when a line has moved. The modules that matter most per task:
 
-| Task | Read |
+| Task | Modules |
 |---|---|
 | Any deliverable | `register.md`, `voice.md`, `banned.md`, `facts.md` |
 | Revising after the user's notes | add `feedback.md` |
