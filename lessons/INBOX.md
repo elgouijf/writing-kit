@@ -14,6 +14,10 @@ Scope tags: `all`, `reports`, `coursework`, `academic-english`, `explaining`, `l
 
 ---
 
+## 2026-11-06 · reports · open
+A report said a method "gives the best recall and MRR" meaning best within one subgroup of a table, while the source marked other rows as best overall; the reader took it as false.
+A "best", "highest" or "worst" claim names its comparison set in the same sentence ("among the 100-unit networks"), and never contradicts what the source marks as best.
+
 ## 2026-10-27 · explaining · open
 Follow-up answers in a chat explanation grew into tables, recaps and side notes; reply: "too much blah blah. Try to be concise, try to be direct."
 In follow-up questions during an explanation, answer the exact question in a few lines, with one small example at most; no restating, no extra tables.
