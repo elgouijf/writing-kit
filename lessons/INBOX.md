@@ -14,6 +14,10 @@ Scope tags: `all`, `reports`, `coursework`, `academic-english`, `explaining`, `l
 
 ---
 
+## 2026-11-11 · coursework · open
+After "do the reports", a deliverable came back as a "draft" covering only the explicit tasks, with a placeholder box and a list of open questions; the user: "I don't want the draft. I want the final full version."
+When the user asks for a deliverable, hand in a complete final version covering every part of the source, with no placeholders; list the uncertain points in the reply, not in the document.
+
 ## 2026-11-06 · reports · open
 A report said a method "gives the best recall and MRR" meaning best within one subgroup of a table, while the source marked other rows as best overall; the reader took it as false.
 A "best", "highest" or "worst" claim names its comparison set in the same sentence ("among the 100-unit networks"), and never contradicts what the source marks as best.
