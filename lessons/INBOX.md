@@ -89,3 +89,7 @@ Write the index set under every sum ($\sum_{v\in N_i(u)}$), as the source does, 
 ## 2026-11-06 · explaining / course book · promoted → E18
 A step figure of a gated unit drew the value as flowing through the gate box and left out the old state; the reader could not follow it. Side-by-side figures of the plain and the gated unit, one shared layout, the extra memory path highlighted, made it click, with an analogy carried through the text.
 Wire a figure exactly like its formula (each term an arrow into the operator that uses it, control signals from the side, carried state as its own line), and draw variants of one mechanism side by side in one layout with the differing element highlighted.
+
+## 2026-11-11 · paper review · promoted → V21
+A fact check of a one-page paper review found the summary stronger than the paper: "most" for "lots of", "disliked rather than unknown" for a comparison between items, "the dominant approach" for one of two, a dataset called "private" though the paper never says so, and a reviewer objection that ignored the paper's own second argument. The author: stay inside what the paper states.
+Report a source only as far as it goes; reword an unstated inference as what can be checked, or drop it; give the paper's counter-argument before objecting.
