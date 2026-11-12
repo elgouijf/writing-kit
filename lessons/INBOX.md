@@ -14,6 +14,10 @@ Scope tags: `all`, `reports`, `coursework`, `academic-english`, `explaining`, `l
 
 ---
 
+## 2026-11-12 · coursework · open
+A quiz answer packed its working into slash lists ("x1: 65 / [35] / 75 → C2") and gave only the merge order of an iterative algorithm; the user: give "a more rigorous demonstration", "even if it takes more space", and "show how the similarity matrix evolves".
+In a worked answer, name the function or notation once, show each computed value expanded, highlight the value chosen at each step, and show every intermediate state of an iterative algorithm (one small matrix per step, several per row). Open: it pulls against "keep it short" when the brief says nothing.
+
 ## 2026-11-11 · coursework · open
 After "do the reports", a deliverable came back as a "draft" covering only the explicit tasks, with a placeholder box and a list of open questions; the user: "I don't want the draft. I want the final full version."
 When the user asks for a deliverable, hand in a complete final version covering every part of the source, with no placeholders; list the uncertain points in the reply, not in the document.
