@@ -14,6 +14,10 @@ Scope tags: `all`, `reports`, `coursework`, `academic-english`, `explaining`, `l
 
 ---
 
+## 2026-11-30 · course summaries · coursework · open
+A weekly deliverable lost the fixed AI-use statement that every earlier one in the series ended with.
+In a recurring deliverable, copy the fixed blocks (AI-use statement, header, sign-off) from the previous instance and check the new one's ending against it.
+
 ## 2026-11-12 · coursework · open
 A quiz answer packed its working into slash lists ("x1: 65 / [35] / 75 → C2") and gave only the merge order of an iterative algorithm; the user: give "a more rigorous demonstration", "even if it takes more space", and "show how the similarity matrix evolves".
 In a worked answer, name the function or notation once, show each computed value expanded, highlight the value chosen at each step, and show every intermediate state of an iterative algorithm (one small matrix per step, several per row). Open: it pulls against "keep it short" when the brief says nothing.
@@ -101,3 +105,15 @@ Wire a figure exactly like its formula (each term an arrow into the operator tha
 ## 2026-11-11 · paper review · promoted → V21
 A fact check of a one-page paper review found the summary stronger than the paper: "most" for "lots of", "disliked rather than unknown" for a comparison between items, "the dominant approach" for one of two, a dataset called "private" though the paper never says so, and a reviewer objection that ignored the paper's own second argument. The author: stay inside what the paper states.
 Report a source only as far as it goes; reword an unstated inference as what can be checked, or drop it; give the paper's counter-argument before objecting.
+
+## 2026-11-22 · explaining / course book · new
+Asked to "formalize a way of understanding every technicality" of a project, the assistant wrote a standalone HTML page; the user wanted the kit's course book, which exists for exactly that.
+When the user wants to learn a body of material in depth (a course, or a project's architecture), build or extend a course book with the course-book skill, not an ad-hoc page.
+
+## 2026-11-22 · explaining / course book · new
+A course book for interview prep on one project reached 53 pages: every chapter had a source card, intuition, worked example, Say it and traps box, plus 85 Q&A. The user: far too big. Rewritten to 28 pages: one compact section per part, one Say it box each, 30 short questions, figures only where they carry the mechanism.
+For a prep book on a single project, size it to what can be reread before the interview (about 20 pages of content): drop per-chapter cards and trap boxes, merge small chapters, keep one Say it per chapter and only the likely questions.
+
+## 2026-11-22 · spoken text · new
+A pitch to be said aloud was delivered as five numbered sections with headings and timings; the user wanted one cohesive speech running 7 to 8 minutes. It also stated, from secondary project notes, that salespeople already wrote their reports in the car; the user, who knows the domain, said that was false (the car is what the product makes possible).
+Write a speech as one continuous text with spoken transitions, sized to the stated duration (about 130 to 140 words a minute). A claim about how the user's own domain works comes from the user or a primary source, never from a summary note alone.
