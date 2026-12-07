@@ -14,3 +14,4 @@
 - **G12. Placement.** Pin each float with `[H]` right after the paragraph that first cites it; keep citations in numeric order inside a paragraph; check every float against the page of its first citation. (user)
 - **G13. A float that leaves a hole moves after the next paragraph, or splits** (two small figures side by side in minipages). Work backwards from the hole nearest the lost page, one change per build. (exp)
 - **G14. A wide table shrinks `\tabcolsep` and its headers before its font.** (exp)
+- **G15. Every formula in a deliverable is typeset, in tables too.** In a Word file, write the answer in Markdown with LaTeX math and convert it with pandoc to native equations; never plain-text formulas like `3 / (√3 × √5)`. Give each table explicit column widths and check the PDF render: the grader reads many papers. (user)

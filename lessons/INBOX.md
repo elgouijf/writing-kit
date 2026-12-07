@@ -117,3 +117,7 @@ For a prep book on a single project, size it to what can be reread before the in
 ## 2026-11-22 · spoken text · new
 A pitch to be said aloud was delivered as five numbered sections with headings and timings; the user wanted one cohesive speech running 7 to 8 minutes. It also stated, from secondary project notes, that salespeople already wrote their reports in the car; the user, who knows the domain, said that was false (the car is what the product makes possible).
 Write a speech as one continuous text with spoken transitions, sized to the stated duration (about 130 to 140 words a minute). A claim about how the user's own domain works comes from the user or a primary source, never from a summary note alone.
+
+## 2026-12-07 · formulas in a Word deliverable · promoted → G15
+A quiz answer filled into a .docx wrote every formula as plain text, in paragraphs and table cells (`Q(C1) = 14/24 − (16/24)² = …`, `3 / (√3 × √5) = 0.77`). The user found it readable but hard on a grader who reads many papers, and asked for LaTeX-quality math.
+Typeset every formula: Markdown with LaTeX math, converted by pandoc into native Word equations, spliced into the document; tables get explicit column widths; check the rendered PDF.
