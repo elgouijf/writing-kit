@@ -121,3 +121,9 @@ Write a speech as one continuous text with spoken transitions, sized to the stat
 ## 2026-12-07 · formulas in a Word deliverable · promoted → G15
 A quiz answer filled into a .docx wrote every formula as plain text, in paragraphs and table cells (`Q(C1) = 14/24 − (16/24)² = …`, `3 / (√3 × √5) = 0.77`). The user found it readable but hard on a grader who reads many papers, and asked for LaTeX-quality math.
 Typeset every formula: Markdown with LaTeX math, converted by pandoc into native Word equations, spliced into the document; tables get explicit column widths; check the rendered PDF.
+
+## 2026-12-09 · math typesetting covers every quantity · open
+A quiz answer typeset its formulas but left timestamps, sums, set contents and final results as plain text, so equations and prose looked mismatched. The user asked for full LaTeX.
+In a math-heavy answer, every quantity goes in math: values, timestamps, sets, the final results (one display equation, not a bold text line). When a question hides a trap (duplicate timestamps, a boundary case), the answer names it and shows the check, not only the chat.
+
+- 2026-12-09: for an algorithm in a course book, the reader asked for (1) nested dash lists with a distinct dash per level rather than dense prose, (2) each improvement stated as problem → fix → numeric example → why it is safe, (3) each rule as a case saying when it fires, followed by a trace and the reason the rule is not some simpler alternative. Questions like "why subtract?" or "why inherit a value that is not its own?" mark the reason that was missing.
