@@ -8,4 +8,5 @@
 - **T6. A caption is a noun phrase too, and so is its short form and every table header.** "How a risk line is rated" becomes "Rating of a risk line"; "When it is read" becomes "Loading". Grep `\caption`, short captions, table headers and bold text for How/What/Why/When before delivering. (user)
 - **T7. Captions stay on one line, and what leaves a caption survives elsewhere**, in the text or the figure. A count the reader needs to read a chart stays. Captions under two side-by-side figures are the exception. (user)
 - **T8. A register pass covers everything about its topic**: body, captions, figure labels, table headers, appendix and the paragraphs about it in other chapters. (user)
-- **T9. Before delivering, grep every heading** for Why, What, How, When and a leading gerund. (user)
+- **T9. Before delivering, grep every heading** for Why, What, How, When, a leading gerund and the templates of T10. (user)
+- **T10. No heading templates.** "From X to Y", "X as the main difficulty" and "X as a Y" dress a claim as a title and read as generated; name the topic in a plain noun phrase ("Challenges of industrial optimization projects"). (user)

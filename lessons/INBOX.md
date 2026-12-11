@@ -131,3 +131,7 @@ A quiz answer typeset its formulas but left timestamps, sums, set contents and f
 In a math-heavy answer, every quantity goes in math: values, timestamps, sets, the final results (one display equation, not a bold text line). When a question hides a trap (duplicate timestamps, a boundary case), the answer names it and shows the check, not only the chat.
 
 - 2026-12-09: for an algorithm in a course book, the reader asked for (1) nested dash lists with a distinct dash per level rather than dense prose, (2) each improvement stated as problem → fix → numeric example → why it is safe, (3) each rule as a case saying when it fires, followed by a trace and the reason the rule is not some simpler alternative. Questions like "why subtract?" or "why inherit a value that is not its own?" mark the reason that was missing.
+
+## 2026-12-11 · heading templates read as generated · promoted → T10
+A course report used "From prediction to decision", "Modelling as the main difficulty" and "Course selection as an integer program" as headings. The user said no human writes them: each dresses a claim or a slogan as a title. The report had also been written without rereading the rule index first.
+Name the topic of the section in a plain noun phrase ("Optimization models and problem classes", "Challenges of industrial optimization projects"). Never "From X to Y", "X as the main Y" or "X as a Y". Before any rewrite, reread the whole rule index and open every module whose rules the document touches.
