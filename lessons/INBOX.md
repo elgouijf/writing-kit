@@ -14,6 +14,10 @@ Scope tags: `all`, `reports`, `coursework`, `academic-english`, `explaining`, `l
 
 ---
 
+## 2026-12-11 · coursework · open
+A "from your own life" exercise was built from a planning document without checking the user's other files, so the options were not the user's real ones, and test preference values looked like the user's. The user: "Make it grounded. Make sure that everything is true. If you lack some information, you tell me."
+Before modelling the user's own situation, search the whole project for the real data; ask for every preference or value that only the user knows, and never present test values as the user's.
+
 ## 2026-11-30 · course summaries · coursework · open
 A weekly deliverable lost the fixed AI-use statement that every earlier one in the series ended with.
 In a recurring deliverable, copy the fixed blocks (AI-use statement, header, sign-off) from the previous instance and check the new one's ending against it.
