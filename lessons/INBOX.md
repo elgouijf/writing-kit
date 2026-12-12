@@ -135,3 +135,7 @@ In a math-heavy answer, every quantity goes in math: values, timestamps, sets, t
 ## 2026-12-11 · heading templates read as generated · promoted → T10
 A course report used "From prediction to decision", "Modelling as the main difficulty" and "Course selection as an integer program" as headings. The user said no human writes them: each dresses a claim or a slogan as a title. The report had also been written without rereading the rule index first.
 Name the topic of the section in a plain noun phrase ("Optimization models and problem classes", "Challenges of industrial optimization projects"). Never "From X to Y", "X as the main Y" or "X as a Y". Before any rewrite, reread the whole rule index and open every module whose rules the document touches.
+
+## 2026-12-12 · name the known math first · open
+An explanation of a projection model went through triangles, a dome analogy and a lens cross-section before the reader recognised it as spherical coordinates with the radius dropped. The reader said that framing alone would have saved most of the time.
+When a new model is a standard math object in disguise (spherical or polar coordinates, similar triangles, a change of basis), say so in the first sentence and map each symbol to it. Analogies and physical pictures come after, only if still needed.
