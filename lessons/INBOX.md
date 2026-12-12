@@ -14,6 +14,10 @@ Scope tags: `all`, `reports`, `coursework`, `academic-english`, `explaining`, `l
 
 ---
 
+## 2026-12-12 · coursework · open
+Answer cells of a notebook report went out without the style loop: passives ("labels cannot be evaluated", "values were recalculated"), "X, not Y" ("recalculated here, not re-counted"), "rather than", and process notes ("No new program needed") that only describe how the answer was built. The user: answers sound robotic; the kit exists, so these mistakes should not happen.
+Run the full loop (check_style, opener and 5-gram scans, a read-through) on the prose of every notebook Markdown cell before saving, exactly as for a PDF; extract the prose lines first, since tables and display math confuse the scanner.
+
 ## 2026-12-11 · coursework · open
 A "from your own life" exercise was built from a planning document without checking the user's other files, so the options were not the user's real ones, and test preference values looked like the user's. The user: "Make it grounded. Make sure that everything is true. If you lack some information, you tell me."
 Before modelling the user's own situation, search the whole project for the real data; ask for every preference or value that only the user knows, and never present test values as the user's.
