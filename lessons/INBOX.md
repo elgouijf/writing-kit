@@ -14,6 +14,10 @@ Scope tags: `all`, `reports`, `coursework`, `academic-english`, `explaining`, `l
 
 ---
 
+## 2026-12-13 · coursework · open
+An answer to be pasted into a learning platform's plain text box contained Markdown headings, backticks and a table, which would show as raw symbols. The user wanted the comparison kept but readable as pasted.
+When a deliverable goes into a plain text field, use no Markdown: numbered plain headings, and render a table as one "Criterion: A …; B …" line per row.
+
 ## 2026-12-12 · coursework · open
 Answer cells of a notebook report went out without the style loop: passives ("labels cannot be evaluated", "values were recalculated"), "X, not Y" ("recalculated here, not re-counted"), "rather than", and process notes ("No new program needed") that only describe how the answer was built. The user: answers sound robotic; the kit exists, so these mistakes should not happen.
 Run the full loop (check_style, opener and 5-gram scans, a read-through) on the prose of every notebook Markdown cell before saving, exactly as for a PDF; extract the prose lines first, since tables and display math confuse the scanner.
