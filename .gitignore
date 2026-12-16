@@ -4,3 +4,6 @@
 *.out
 *.toc
 __pycache__/
+
+# Session handoffs: local notes, never committed
+handoff-*.md
